@@ -14,10 +14,3 @@ The porogramming foundation of the language has been based on the following conc
 * [Services](#the-data)
 * [Communication Channels](#the-data)
 * [User Interface](#the-data)
-
-
-
-
-____________________
-2022 AionNEXT Corporation<br>
-we build soft and you build app | <b>soft4app</b>
