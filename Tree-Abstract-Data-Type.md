@@ -18,7 +18,7 @@ There are two basic types of trees. In a recursive tree or unordered tree, a tre
  
 In graph theory, a tree is a connected acyclic graph. A rooted tree is such a graph with a vertex singled out as the root. In this case, any two vertices connected by an edge inherit a parent-child relationship.
     
-Common operations
+## Common operations
 
 * Enumerating all the items
 * Enumerating a section of a tree
