@@ -28,3 +28,4 @@ In graph theory, a tree is a connected acyclic graph. A rooted tree is such a gr
 * Removing a whole section of a tree (called pruning)
 * Adding a whole section to a tree (called grafting)
 * Finding the root for any node (or roots , a node can have many roots)
+* Tree traversal (BFS, DFS)
