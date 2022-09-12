@@ -1,4 +1,4 @@
 * [[Programming Guide]]
 * [[Language Reference ]]
-* [[ Advanced Concepts ]]
-* [[]]
+* [[Advanced Concepts ]]
+* [[Thinkig in BozCod]]
