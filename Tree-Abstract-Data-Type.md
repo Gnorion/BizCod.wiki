@@ -23,7 +23,7 @@ In graph theory, a tree is a connected acyclic graph. A rooted tree is such a gr
 * Enumerating all the items
 * Enumerating a section of a tree
 * Searching for an item
-* Adding a new item at a certain position on the tree ( anode can only be added to a parent node)
+* Adding a new item at a certain position on the tree ( a node can only be added to a parent node)
 * Deleting an item
 * Removing a whole section of a tree (called pruning)
 * Adding a whole section to a tree (called grafting)
