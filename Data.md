@@ -168,11 +168,11 @@ model SavingsAccount inherits from Account, InterestAccount
 
 While data models define data structures and provide the information about the business objects, they alone do not provide any means to manipulate (process) its content. A method is simply a function that provides means to process the data model structures and are attached to the data model
 
-Since it is a separate topic, refer to [method](Method.md) for more information about data model methods.
+Since it is a separate topic, refer to **[[Methods]]** for more information about data model methods. 
 
 
 # Data domain
-
+[[Domain]]
 once the data models are defined they can be grouped into coherent set of data models called object domains. A domain is a collection of data models that provide another form of abstraction to operate at the data model groups and capture the dependencies between the data models. Here are the building block of data domains
 
 | element                           | description   |
