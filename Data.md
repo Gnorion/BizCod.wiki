@@ -171,9 +171,11 @@ While data models define data structures and provide the information about the b
 Since it is a separate topic, refer to **[[Methods]]** for more information about data model methods. 
 
 
-# Data domain
+# Domains
 
-Once the data models are defined they can be grouped into coherent set of data models called object domains. [[Domain]] for more detail.
+Once the data models are defined they can be grouped into coherent set of data models called object domains. 
+
+See **[[Domain]]** for more detail.
 
 
 ____________________
