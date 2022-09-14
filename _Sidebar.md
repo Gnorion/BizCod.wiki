@@ -6,4 +6,4 @@
 * [[Rule Development Methodology]]
 * [[Functions]]
 * [[Glossary]]
-*[[Discussions]]
+* [[Discussions]]
