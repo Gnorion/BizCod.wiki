@@ -15,6 +15,7 @@ The programming foundation of the language has been based on the following conce
 * [[Procedural Logic]]
 * [[Methods]]
 * [[User Interface]]
+* [[Rule Development Methodology]]
 
 
 
