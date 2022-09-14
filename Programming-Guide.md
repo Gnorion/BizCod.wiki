@@ -10,8 +10,8 @@ The language has been designed to provide a common development platform for both
 The programming foundation of the language has been based on the following concepts :
 * [[BizCOD Data]]
 * [[Procedural Logic]]
-* [Knowledge](#the-data)
-* [Services](#the-data)
-* [Communication Channels](#the-data)
-* [User Interface](#the-data)
+* [[Knowledge]]
+* [[Services]]
+* [[Communication Channels]]
+* [[User Interface]]
 * [[Functions]]
