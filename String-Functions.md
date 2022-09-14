@@ -3,7 +3,7 @@
 Function|Example
 -|-
  +|`'THE' + ' '  + 'CAT'` returns  'THE CAT' concatenate two strings
- + with variable substitution|`'THE' + $n  + 'CATS'` returns  'THE 2 CATS' if n is 2
+ .|`'THE ' + $n  + ' CATS'` returns  'THE 2 CATS' if n is 2. Type conversion is automatic
  <|`'CAT' < 'CAR' ` returns true compare two strings
  <=|
  <>|
@@ -12,7 +12,7 @@ Function|Example
  .alphabet|`'THE CAT SAT ON THE MAT'.alphabet` returns ' ACEHMNOST'
  .characterAt(i)|`'THE CAT SAT ON THE MAT'.characterAt(6)` returns A
  .charsIn(validset)|`'THE CAT SAT ON THE MAT'.charsIn(' ACEHMNOST')` returns true
- .concat(string)|`'THE CAT SAT'.concat(' ON THE MAT')` returns 'THE CAT SAT ON THE MAT'
+ .concat(string)|`'THE CAT SAT'.concat(' ON THE MAT')` returns 'THE CAT SAT ON THE MAT' (see als 
  .contains(string)|`'THE CAT SAT ON THE MAT'.contains('THE')` returns 2
  .                |`'THe CAT SAT ON THE MAT'.contains('THE')` returns 1
  .                |`'THE CaT SAT oN THE MaT'.toUpper.contains('Mat'.toUpper)` returns 1
@@ -32,7 +32,8 @@ Function|Example
  .         |`'GUUCACUUAACACCCGUGAAAUGA'.toProtein` returns Val-His-Leu-Thr-Pro-**Val**-Lys-. Sickle Cell - Mutation -  GAG is replaced by GUG in the sickle cell
  .regexMatches(regex)|returns true if the string matches the regular expression
  .regexReplace(regex,string)|anything that matches regex is replaced with string. 
- .replace(stringToBeReplaced,replacementString|`'THE CAT SAT ON THE MAT'.replace('THE','A')` returns 'A CAT SAT ON A MAT'
+ .replace(fromStr,toStr|`'THE CAT SAT ON THE MAT'.replace('THE','A')` returns 'A CAT SAT ON A MAT'
+ .replace(fromStr,toStr,startAt|`'THE CAT SAT ON THE MAT'.replace('THE','A',2)` returns 'THE CAT SAT ON A MAT'
  .size|`'THE CAT SAT ON THE MAT'.size` returns 22
  .soundex|`'Robert'.soundex = 'Rupert'.soundex'` returns true. Numeric value representing the phonetic sound of the string. 'R163' in this example
  .metaphone|`'mississipi'.metaphone='mosasupy'.metaphone` returns  true  since both produce 'MSSP'. 
