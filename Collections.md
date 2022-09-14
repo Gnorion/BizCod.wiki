@@ -37,7 +37,7 @@ What is the sum of the incomes for the oldest N males?            | `incomeSum={
 What state does the youngest person over 65 live in?              | `state={p in Person,age>65}.state->sortedBy(age)->first.state`
 Find all the males over 65.                                       | `seniorMales={p in Person,age>65,gender='male'}` collection saved for further use
 Then find their average income.                                   | `seniorMaleAvgIncome=seniorMales.income->avg`     result is a value
-Is the highest income of the oldest 5 persons greater than 10000? | `{p in Person}->sortedBy(age)->first(5)->sortedBy(income)->first.income>10000`
+Is the highest income of the oldest 5 persons greater than 10000? | `{p in Person}->sortedBy(age)->first(5)->sortedByDesc(income)->first.income>10000`
 Is person with the lowest income over parm.x a parm.gender        | `{p in Person, income > parm.x} ->sortedBy(income)->first.gender = parm.gender`
 Is there a male over 65?                                          | `{p in Person,age>65}->exists(gender='male')`
 or alternatively                                                  | `{p in Person}->exists(gender='male',age>65)`
@@ -56,38 +56,43 @@ size, iterator(), add() or +=, remove() or -=, clear
 ## Single Collection operators
   Operation|Example
   -|-
-->exists|
-->forall|
-->isEmpty|
-->notEmpty|
-->size|
-->sortedBy|
-->sortedByDesc|
+->exists|`{p in Person,age>65}->exists(gender='male')` true if **any** p over 65 is male
+->forall|`{p in Person,age>65}->forAll(gender='male')` true is **all** p over 65 are male
+->isEmpty|`{p in Person,age>65}->isEmpty` true if there are **no** p over 65
+->notEmpty|`{p in Person,age>65}->notEmpty` true if there is **at least one** p over 65
+->size|`{p in Person,age>65}.size` returns the number of  p over 65
+->sortedBy|`{p in Person,age>65}->sortedBy(age)` the set of p over 65 in ascending age
+->sortedByDesc|`{p in Person,age>65}->sortedByDec(age)` the set of p over 65 in descending age
 ## Sequenced Collection operators
   Collection must be sorted eg `sortedCollection=collection->sortedBy(age)`
   
   Operation|Example
   -|-
-->at(n)|
-->next|
-->first(n)|
-->last(n)|
-->subSequence(i,j)|
+->at(n)|`{p in Person,age>65}->sortedBy(age)->at(1)` returns the youngest p over 65
+->first(n)|`{p in Person,age>65}->sortedBy(age)->first` returns the youngest p over 65
+->last(n)|`{p in Person,age>65}->sortedBy(age)->last(2)` returns the oldest 2| p over 65
+->subSequence(i,j)|`{p in Person}->sortedBy(age)->subSequence(2,Person.size-1)` returns all but the youngest and oldest p
 
-## Multiple Collection operators (collections of same type)
-  Assume A={red,green,blue} and B={red,yellow,blue}
+## Multiple Collection operators (Collections are of the same type)
+  Assume A={red,green,blue} and B={red,yellow,blue,purple} where A and D are sets of instances of the same type
   
-  Operation|Example|Result
-  -|-|-
-->union              | `C=A->union(B)`         |C={red,green,yellow,blue}
-->intersection       | `C=A->intersection(B)`  |C={red,blue}
-->difference         | `C=A->diff(B)`          |C={green.yellow}
+  Operation|Example|Result|Explain
+  -|-|-|-
+union              | `C=A+B`         |C={red,green,yellow,blue,purple} | what is in A and B combined. `A+B=B+A`
+intersection       | `C=A@B`         |C={red,blue}                     | what is common to both A and B. Note `A@B<>B@A`
+difference         | `C=A-B`         |C={green}                        | what is in A but not B. `A-B<>B-A`
+difference         | `C=B-A`         |C={yellow,purple}                | what is in B but not A.
+difference         | `C=(A+B)-(A@B)` |C={yellow,green,purple}          | what is not in both A and B. Also `C=(A-B)+(B-A)`
+difference         | `C=(A@B)-(A+B)` |C={}                             | always the empty set. 
 
-## Multiple Collection operators (collections of different type but implementing a common interface)
- Operation|Example
-  -|-
-->merge      |     `transportation=cars->merge(boats)->merge(planes)` or `transportation=cars+boats+planes`
-.            |     `transportation=cars[seats>4,insured=True]->merge(boats[type='hovercraft',seaworthy=True])->merge(planes[age<5])` 
+## Multiple Collection operators (Collections may be of **different type**) 
+Each should implement a common interface
+Common attributes (if any) must be of the same type. 
+Common methods (if any) may have different implementations but must return the same data type
+ Operation|Example|Explain
+  -|-|-
+union        | `transportation=cars+boats+planes`|merges three sets of **different types**  into a single set with the combined attributes of all of them (effectively dynamic multiple inheritance)
+union        | `transportation={c in Cars,seats>4,insured=True}+(b in boats,type='hovercraft',seaworthy=True})+{p in Planes,age<5}` | merges three sets with filters
   
 ## Attribute specific operators:
    Operation|Example
