@@ -11,7 +11,11 @@ A collection can be sequenced on one or more attributes using ->sortedBy or ->so
 Can return any data type including a collection.
 
 General structure can be
-`<collection name>[<filter expression>]-><operations>`  or  `<collection name>.<attribute name>[<filter expression>]-><operations>`
+`{<alias> in <collection>,<filter expression>}-><operation>`  when operation applies to the collection as a whole or
+`{<alias> in <collection>,<filter expression>}.<attribute>-><operation>` when the operation applies to an attribute of the collection
+
+Multiple collections can be joined and filtered
+eg `{p in Persons, c in Cars, p.colorPref=c.color}`would produce a collection of tuples {p,c} where the car has a color the person prefers
   
 Business Question                                                 | Possible Implementation
 ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------
