@@ -1,8 +1,17 @@
 # Rule Development Methodology
 
 ## Identify the decision being made.
-For example “Determine the overall insurance risk for a property along with its annual premium”
-A *decision* is *one or more rules* that may be organised into a number of *rule groups*
+A **decision** is *one or more rules* that may be organised into a number of **rule groups** that transform a set of inputs into a set of outputs.
+![image](https://user-images.githubusercontent.com/75703354/190249789-5d0b74b5-696a-4c69-925f-ede408f82d1b.png)
+
+
+
+A **decision** may use procedural logic or inferencing logic or a combination. A decision can also use deep learning.
+
+**Rule Groups** are also called **rulesets**, **decision tables** or **rule methods**
+
+For example _Determine the overall insurance risk for a property along with its annual premium_
+
 
 ## Identify the factors that affect the decision. 
 For example:
