@@ -3,6 +3,7 @@
 Function|Example
 -|-
  +|`'THE' + ' '  + 'CAT'` returns  'THE CAT' concatenate two strings
+ + with variable substitution|`'THE' + $n  + 'CATS'` returns  'THE 2 CATS' if n is 2
  <|`'CAT' < 'CAR' ` returns true compare two strings
  <=|
  <>|
