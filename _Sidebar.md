@@ -6,5 +6,5 @@
 * [[Rule Development Methodology]]
 * [[Functions]]
 * [[Glossary]]
-* [[Miscellaneous Documents]]
+* [[Miscellaneous Documents for Download]]
 * [Discussions](https://github.com/AionNext/BizCod/discussions)
