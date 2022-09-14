@@ -1,12 +1,13 @@
 # Collections
 
-We need to review and refine this list depending on what can be implemented
-Mike :smiley:``
+* Collections are sets of objects that can be named and referred to. 
+* Different types of object can be grouped into a single collection.
+* Objects in a collection can be basic data types, or structured data types or even collections.
+* Special operations are available for processing collections
 
 ## Operations on Collections
-A collection can be sequenced on one or more attributes using ->sortedBy or ->sortedByDesc
-
-Can return any data type including a collection.
+* A collection can be sequenced on one or more attributes using ->sortedBy or ->sortedByDesc
+* An operation can return any data type including a collection.
 
 General structure can be
 
@@ -14,8 +15,12 @@ General structure can be
 
 `{<alias> in <collection>,<filter expression>}.<attribute>-><operation>` when the operation applies to an attribute of the collection
 
-Multiple collections can be joined and filtered
-eg `{p in Persons, c in Cars, p.colorPref=c.color}`would produce a collection of tuples {p,c} where the car has a color the person prefers
+Multiple collections can be joined and filtered. 
+  
+Example|Explanation
+--|--
+`{p in {red,green,blue}, (q in {1,2,3}}` | would generate the cross produce of 9 tuples of the form (p,q)
+`{p in Persons, c in Cars, p.colorPref=c.color}` | would produce a collection of tuples {p,c} where the car has a color the person prefers
   
 Business Question                                                 | Possible Implementation
 ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------
