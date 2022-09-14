@@ -1,9 +1,7 @@
 # Collections
 
-I created this list of operations on collections from the point of view of what business functions a person might want to perform.
-I've also included some samples of what the syntax might look like. 
-Do you think this is worth pursuing? :smiley:
-Mike
+We need to review and refine this list depending on what can be implemented
+Mike :smiley:``
 
 ## Operations on Collections
 A collection can be sequenced on one or more attributes using ->sortedBy or ->sortedByDesc
@@ -11,7 +9,9 @@ A collection can be sequenced on one or more attributes using ->sortedBy or ->so
 Can return any data type including a collection.
 
 General structure can be
+
 `{<alias> in <collection>,<filter expression>}-><operation>`  when operation applies to the collection as a whole or
+
 `{<alias> in <collection>,<filter expression>}.<attribute>-><operation>` when the operation applies to an attribute of the collection
 
 Multiple collections can be joined and filtered
