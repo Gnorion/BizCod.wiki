@@ -28,26 +28,26 @@ Are all the people over 65 male?                                  | `{p in Perso
 Are there any males over 65 ?                                     | `{p in Person,age>65,gender='male'}->notEmpty`     returns T or F
 Are there any non-males over 65?                                  | `{p in Person,age>65,gender<>'male'}->notEmpty`
 What is the highest income for males over 65?                     | `highest={p in Person,age>65,gender='male'}.income->max`
-Is the youngest person over 65 a male?                            | `{p in Person,age>65}->sortedBy(age)->first = 'male'`returns T or F
+Is the youngest person over 65 a male?                            | `{p in Person,age>65}->sortedBy(age)->first.gender = 'male'`returns T or F
 What is the sum of incomes for people over 65                     | `incomeSum={p in Person,age>65}.income->sum`        returns the sum of incomes
 Is the lowest income for over 65s greater than zero?              | `{p in Person,age>65}.income->min >0`               returns T or F
-What is the average age of the oldest 3 males between 21 and 45?  | `avgAge={p in Person,age in [20..65],gender='male'}->sortedBy(age)->first(3)->avg`
+What is the average age of the oldest 3 males between 21 and 45?  | `avgAge={p in Person,age in [20..65],gender='male'}->sortedBy(age)->first(3).age->avg`
 Which are the oldest 3 males between 21 and 45?                   | `oldest={p in Person,age in [20..65],gender='male'}->sortedBy(age)->first(3)` collection
-What is the sum of the incomes for the oldest N males?            | `incomeSum={p in Person,gender='male'}->sortedByDesc(age)->first(N)->sum`
-What state does the youngest person over 65 live in?              | `state={p in Person,age>65}.state->sortedBy(age)->first`
+What is the sum of the incomes for the oldest N males?            | `incomeSum={p in Person,gender='male'}->sortedByDesc(age)->first(N).income->sum`
+What state does the youngest person over 65 live in?              | `state={p in Person,age>65}.state->sortedBy(age)->first.state`
 Find all the males over 65.                                       | `seniorMales={p in Person,age>65,gender='male'}` collection saved for further use
 Then find their average income.                                   | `seniorMaleAvgIncome=seniorMales.income->avg`     result is a value
-Is the highest income of the oldest 5 persons greater than 10000? | `{p in Person}.income->sortedBy(age)->first(5)->sortedBy(income)->first>10000`
-Is person with the lowest income over parm.x a parm.gender        | `person.gender[income > parm.x] ->sortedBy(income)->first = parm.gender`
-Is there a male over 65?                                          | `person[age>65]->exists(gender='male')`
-or alternatively                                                  | `person->exists(gender='male',age>65)`
+Is the highest income of the oldest 5 persons greater than 10000? | `{p in Person}->sortedBy(age)->first(5)->sortedBy(income)->first.income>10000`
+Is person with the lowest income over parm.x a parm.gender        | `{p in Person, income > parm.x} ->sortedBy(income)->first.gender = parm.gender`
+Is there a male over 65?                                          | `{p in Person,age>65}->exists(gender='male')`
+or alternatively                                                  | `{p in Person}->exists(gender='male',age>65)`
 .                                                                 |
 Find the sum of the two lowest book prices                        | `lowest_two=Books->sortedBy(price)->at(1).price + Books->sortedBy(price)->at(2).price`
 or                                                                | `lowest_two=Books->sortedBy(price)->first(2).price->sum`
 or                                                                | `lowest_two=Books->subSequence(1,2).price->sum`
 
 Person->iterate(<any expression>)
-Eg Person->iterate(Person.
+Eg {p in Person}->iterate(p.spendable=p.gross-p.taxes)
 
 
 ## Basic Collection Operators
@@ -96,13 +96,13 @@ size, iterator(), add() or +=, remove() or -=, clear
 ->min
 ->avg
 ->allContain(<string>)|`Person[age>65].gender->allContain('male')` equivalent to `Person->forAll(age>65,gender='male')`
-->uniqueCount(<string>)|`Person[age in 18..65].gender.uniqueCount`
+->uniqueCount(<string>)|`{p in Person,age in [18..65]}.gender.uniqueCount` Number of unique genders in persons 18..65
 
 ## Filters (produce subsets of a collection)
 [list of any valid expression involving attributes of the collection that evaluates to boolean]
   
-  Person[age>65] just those instances where age >65
-  Person is equivalent to Person[] and Person[*] meaning every instance of the ckass
+  {p in Person,age>65} just those instances where age >65
+  Person is equivalent to Person[] and Person[*] meaning every instance of the class
   Person[n] any n arbitrary instances (can't think why we'd need this yet)
   
-  Person[age>65,gender='male'] allows the filters to be applied in any order (perhaps even in parallel) and is equivalent to Person[age>65][gender='male'] which requires the age filter to be applied first and then the gender filter is applied to the results. Not sure if it makes a huge difference
+  {p in Person,age>65,gender='male'} allows the filters to be applied in any order (perhaps even in parallel) and is equivalent to {{p in Person,age>65},gender='male'} which requires the age filter to be applied first and then the gender filter is applied to the results. Not sure if it makes a huge difference
