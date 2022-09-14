@@ -8,9 +8,14 @@ The language has been designed to provide a common development platform for both
 # Introduction
 
 The programming foundation of the language has been based on the following concepts :
-* [Data](Global-Enterprise)
-* [[Procedural Logic]]
+* [[Data]]
+* [[Domain]]
+* [[Function]]
 * [[Knowledge]]
+* [[Logic]]
+* [[Method]]
+* [[User Interface]]
+
 
 
 The following chapters provide the detailed explanation of these concepts
