@@ -6,4 +6,4 @@
 * [[Decimal Functions]]
 * [[Date Functions]]
 * [[Logical Functions]]
-* [[Collection Functions]](Collections)
+* [Collection Functions](Collections)
