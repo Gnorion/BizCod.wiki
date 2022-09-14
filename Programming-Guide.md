@@ -9,7 +9,7 @@ The language has been designed to provide a common development platform for both
 
 The porogramming foundation of the language has been based on the following concepts :
 * [Data](Data.md)
-* [Procedural Logic](Logic.md)
+* [Procedural Logic]
 * [Knowledge](#the-data)
 * [Services](#the-data)
 * [Communication Channels](#the-data)
