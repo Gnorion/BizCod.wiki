@@ -4,3 +4,4 @@
 * [[Thinking in BizCod]]
 * [[Rule Development Methodology]]
 * [[Functions]]
+* [[Glossary]]
