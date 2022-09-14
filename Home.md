@@ -7,7 +7,7 @@ The language has been designed to provide a common development platform for both
 
 # Introduction
 
-The porogramming foundation of the language has been based on the following concepts :
+The programming foundation of the language has been based on the following concepts :
 * [Data](Global-Enterprise)
 * [Procedural Logic](#the-data)
 * [Knowledge](#the-data)
