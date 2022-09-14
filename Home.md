@@ -13,7 +13,7 @@ The programming foundation of the language has been based on the following conce
 * [[Functions]]
 * [[Knowledge]]
 * [[Procedural Logic]]
-* [[Method]]
+* [[Methods]]
 * [[User Interface]]
 
 
