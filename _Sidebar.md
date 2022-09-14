@@ -3,4 +3,4 @@
 * [[Advanced Concepts ]]
 * [[Thinking in BizCod]]
 * [[Rule Development Methodology]]
-* [[Collections]]
+* [[Functions]]
