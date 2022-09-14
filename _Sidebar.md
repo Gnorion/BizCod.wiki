@@ -2,4 +2,4 @@
 * [[Language Reference ]]
 * [[Advanced Concepts ]]
 * [[Thinking in BizCod]]
-* [[Methodology]]
+* [[Rule Development Methodology]]
