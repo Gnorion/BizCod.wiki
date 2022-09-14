@@ -14,3 +14,4 @@ The programming foundation of the language has been based on the following conce
 * [Services](#the-data)
 * [Communication Channels](#the-data)
 * [User Interface](#the-data)
+* [[Functions]]
