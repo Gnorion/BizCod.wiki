@@ -172,46 +172,9 @@ Since it is a separate topic, refer to **[[Methods]]** for more information abou
 
 
 # Data domain
-[[Domain]]
-once the data models are defined they can be grouped into coherent set of data models called object domains. A domain is a collection of data models that provide another form of abstraction to operate at the data model groups and capture the dependencies between the data models. Here are the building block of data domains
 
-| element                           | description   |
-|--------------------------------|------------------------------------------------------------------------|
-| models                        |  data models that belong to the data domain                    |
-| arrows                    | the transformations (mapping) between the models                                          | 
-| relations                     | the relations between the data models in the domain                                        | 
-| associations                     | the associations between the data models in the domain                                        | 
+Once the data models are defined they can be grouped into coherent set of data models called object domains. [[Domain]] for more detail.
 
-
-
-```js
-    define domain BankingDomain {
-        Account, CommercialAccount, InvestmentAccount, Branch
-}
-```
-(MEP: So does this mean we can refer to BankingDomain.Account  and, say, Amazon.Account with quite different definitions?)
-
-(MS: this is still work in progress and I would need to lay down the foundation first. WE will address it when it is propely defined. But yes, Domains might be instantiated as well just like classes)
-
-```js
-    define arrow <name>(<args>):A->B     
-        <body>
-```
-
-
-```js
-    define association between A.asdasdasd and B.asdsadsadsad one-to-many
-        asdsadsad, 
-        asdasdsads, 
-        asdsad, 
-        asdsadsadsad, 
-        asdasdsad Text
-```
-
-
-```js
-    define diagram <name>(<args>) { asdcxasdsadsad, asdasdsa, asdsadsad, asdasdasdsa }
-```
 
 ____________________
 2022 AionNEXT Corporation<br>
