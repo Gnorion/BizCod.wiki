@@ -1,6 +1,6 @@
 # Functions
 
-
+* [[What are Functions]]
 * [[String Functions]]
 * [[Integer Functions]]
 * [[Decimal Functions]]
