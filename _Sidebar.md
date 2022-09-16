@@ -1,10 +1,10 @@
-* [[BizCOD Home]]
-* [[BizVR Home]]
+* [BizCOD Home](Home)
+* [BizVR Home](https://github.com/AionNext/BizVR/wiki)
 * [[Programming Guide]]
 * [[Language Reference ]]
 * [[Advanced Concepts ]]
 * [[Thinking in BizCod]]
-* [Methodolody for Modeling Decisions (BizVR)](https://github.com/AionNext/BizVR/wiki/Methodology-for-Modeling-Decisions)
+* [Methodology for Modeling Decisions (BizVR)](https://github.com/AionNext/BizVR/wiki/Methodology-for-Modeling-Decisions)
 * [[Functions]]
 * [[Glossary]]
 * [[Miscellaneous Documents for Download]]
