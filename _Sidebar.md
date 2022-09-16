@@ -1,4 +1,5 @@
-* [[Home]]
+* [[BizCOD Home]]
+* [[BizVR Home]]
 * [[Programming Guide]]
 * [[Language Reference ]]
 * [[Advanced Concepts ]]
