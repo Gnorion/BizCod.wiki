@@ -3,7 +3,7 @@
 * [[Language Reference ]]
 * [[Advanced Concepts ]]
 * [[Thinking in BizCod]]
-* [[Rule Development Methodology]]
+* [Methodolody for Modeling Decisions (BizVR)](https://github.com/AionNext/BizVR/wiki/Methodology-for-Modeling-Decisions)
 * [[Functions]]
 * [[Glossary]]
 * [[Miscellaneous Documents for Download]]
