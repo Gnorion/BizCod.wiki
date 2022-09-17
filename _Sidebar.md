@@ -1,4 +1,4 @@
-* [BizCOD Home](Home)
+* [BizCod Home](Home)
 * [BizVR Home](https://github.com/AionNext/BizVR/wiki)
 * [[Programming Guide]]
 * [[Language Reference ]]
