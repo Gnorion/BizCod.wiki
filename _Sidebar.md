@@ -8,4 +8,4 @@
 * [[Functions and Methods]]
 * [[Glossary]]
 * [[Miscellaneous Documents for Download]]
-* [Discussions](https://github.com/AionNext/BizCod/discussions)
+* [BizCOD Discussions](https://github.com/AionNext/BizCod/discussions)
