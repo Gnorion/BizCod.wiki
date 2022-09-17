@@ -5,7 +5,7 @@
 * [[Advanced Concepts ]]
 * [[Thinking in BizCod]]
 * [Methodology for Modeling Decisions (BizVR)](https://github.com/AionNext/BizVR/wiki/Methodology-for-Modeling-Decisions)
-* [[Functions]]
+* [[Functions and Methods]]
 * [[Glossary]]
 * [[Miscellaneous Documents for Download]]
 * [Discussions](https://github.com/AionNext/BizCod/discussions)
