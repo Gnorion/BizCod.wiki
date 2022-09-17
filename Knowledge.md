@@ -6,25 +6,23 @@ BizCod programming language provides a powerful mechanism to capture and represe
 
 ## Rules
 
-Rule is a fundamental element of knowledge base. Rule processes the data and produce side-effects. Side efects are the results of rules applicationa to the data. 
+The Rule is a fundamental element of a knowledge base. Rules process the input data and produce output data. 
 Here is a formal definition of a rule
 
 ```js
   define 
-    rule <rule-name"(<args>) 
+    rule <rule-name(<args>) 
       condition
         <logical-condition>
-        
       action
         <instructions-block>
       
 ```
-Let's ullistrates this concept using the following example of asseinga customer's status. Heer we will capture the business knowledge about customers status using rules 
+Let's use this concept with an example of assigning a customer's status. Here we will capture the business knowledge about customers status using rules 
 
 ```js
-
   define
-    rule customerStatus(customer Customer) 
+    rule customerStatus(customer) 
       condition
         customer.income > 200000
       action
@@ -35,26 +33,23 @@ This rules captures business knowledge about the customer's status.
 
 ## Knowledge Base
 
-
 ```js
-  define 
-    rule asdasdsad(asdsad, asdsadsad, asdsadsa,asdasdas) 
-      condition
-        asdasd.asdsad > asdasdsad.asdsad or sadsadsad. asdasd = "123123123asdas" 
-        
-      action
-        asdsadsad.asdasdsa = 12321.23432
-      
+  define rule R1(color,size,price) 
+      condition  color='red' and size = 'small'   
+      action     price=5.00
+  define rule R2(size,shape,price) 
+      condition  size = 'small' and shape='square' 
+      action     price=10.00
 ```
 
 ```js
   define 
-    ruleset asdasdasdsad
+    ruleset Determine Price of Toys(toy,price)
       facts 
         asdsad, asdsadsad, asdsad, asdasdsad
       rules 
-        asdsadsad(asdsad, asdsad, asdsad)
-        aSDSADSADSAD(ASDSAD,ASDSADASD)
+        R1(toy.color,toy.size,toy.price)
+        R2(toy.color,toy.size,toy.shape,toy.price)
       
 ```
 
