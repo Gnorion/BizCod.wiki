@@ -5,7 +5,7 @@
 * Declarative (what, not how)
 * Forward Chaining
 * Backward Chaining
-* Unification (i.e. Prolog)
+* [[Unification (i.e. Prolog)]]
 * Event Based Execution (when demons)
 * Complex Event Processing (CEP)
 * Categories
