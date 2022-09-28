@@ -1,4 +1,4 @@
-# Prolog Examples
+# Prolog Examples (using Visual Prolog)
 ## Example 1
 ![image](https://user-images.githubusercontent.com/75703354/192683828-7aa27ea1-45d8-4823-8333-5be6d4833856.png)
 ## Example 2
