@@ -11,6 +11,7 @@ The programming foundation of the language has been based on the following conce
 * [[Data]]
 * [[Domain]]
 * [[Knowledge]]
+* [[Contexts (Imported Libraries)]]
 * [[Procedural Logic]]
 * [[Methods]]
 * [[Functions]]
