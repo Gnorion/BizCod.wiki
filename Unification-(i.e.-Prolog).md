@@ -1,6 +1,6 @@
 # Unification (i.e. Prolog)
 
-More Examples: [[Prolog]]
+More Examples: [[Prolog Examples]]
 
 ![image](https://user-images.githubusercontent.com/75703354/192683268-94037811-a329-4332-96f5-1d9e48f18f3f.png)
 ![image](https://user-images.githubusercontent.com/75703354/192683412-612c7827-e34a-4bfe-b8e3-80a6ecb8c8e3.png)
