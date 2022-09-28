@@ -14,7 +14,7 @@ The programming foundation of the language has been based on the following conce
 * [[Contexts (Imported Libraries)]]
 * [[Procedural Logic]]
 * [[Methods]]
-* [Functions] (What are functions)
+* [[What are Functions]]
 * [[User Interface]]
 * [[Rule Development Methodology]]
 * [[Glossary]]
