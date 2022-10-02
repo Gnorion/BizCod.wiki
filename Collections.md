@@ -37,7 +37,7 @@ Is the youngest person over 65 a male?                            | `{p in Perso
 What is the sum of incomes for people over 65                     | `incomeSum={p in Person where age>65}.income.sum`        returns the sum of incomes
 Is the lowest income for over 65s greater than zero?              | `{p in Person where age>65}.income.min >0`               returns T or F
 What is the average age of the oldest 3 males between 21 and 45?  | `avgAge={p in Person where age in [20..65],gender='male'}.sortedBy(age).first(3).age.avg`
-Which are the oldest 3 males between 21 and 45?                   | `oldest={p in Person where age in [20..65],gender='male'}.sortedBy(age)->first(3)` collection
+Which are the oldest 3 males between 21 and 45?                   | `oldest={p in Person where age in [20..65],gender='male'}.sortedBy(age).first(3)` collection saved for later use
 What is the sum of the incomes for the oldest N males?            | `incomeSum={p in Person where gender='male'}.sortedByDesc(age).first(N).income.sum`
 What state does the youngest person over 65 live in?              | `state={p in Person where age>65}.state.sortedBy(age).first.state`
 Find all the males over 65.                                       | `seniorMales={p in Person where age>65,gender='male'}` collection saved for further use
