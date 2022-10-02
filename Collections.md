@@ -12,9 +12,9 @@
 &#124;
 
 General structure can be
-
+<pre>
 `[<element> in <Collection> &#124; <predicate>].<operation>`  when operation applies to the collection as a whole or
-
+</pre>
 `[<element> in <Collection> : <predicate>].<property>.<operation>` when the operation applies to an attribute of the collection
 
 Multiple collections can be joined and filtered. 
