@@ -9,6 +9,10 @@
 * A collection can be sequenced on one or more attributes using ->sortedBy or ->sortedByDesc
 * An operation can return any data type including a collection.
 
+&#9658;
+&#767;
+&#2400;
+
 General structure can be
 
 `[<element> in <Collection> : <predicate>].<operation>`  when operation applies to the collection as a whole or
