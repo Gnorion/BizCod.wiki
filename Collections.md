@@ -1,5 +1,4 @@
-
-![image](https://user-images.githubusercontent.com/75703354/193442932-89a5fb40-fd19-4470-a3b6-6aed2ec8933c.png)
+![image](https://user-images.githubusercontent.com/75703354/193466609-d49720ce-2c91-4e1f-ae01-c9b7639743a3.png)
 
 #  Basic Collections
 There are three basic collections.
@@ -18,8 +17,15 @@ vary as to the methods they provide and the efficiency of those methods.
 * Different types of object can be grouped into a single collection.
 * Objects in a collection can be basic data types, or structured data types or even collections.
 * Special operations are available for processing collections
+* The members of a collection do not even have to be of the same type.
+example `{'red','red',3.24,'2022/12/31',T,{1,2,{'a','b',5}},'red'}` is a collection
 # Sets
-* Sets are collections of objects of the same type that contain no duplicates
+* Sets are collections of objects  that contain no duplicates
+* The objects in a set are called its elements or members. 
+* The elements in a set can be any types of objects, including sets! 
+* The members of a set do not even have to be of the same type.
+Example `{'red',3.24,'2022/12/31',T,{1,2,{'a','red',5}}}`is a set
+
 # Lists
 * Lists are collections of objects that have been arranged into a specific sequence 
 
@@ -32,6 +38,11 @@ General structure can be
 `{<element> in <Collection> | <predicate>}.<operation>`  when operation applies to the collection as a whole or
 
 `{<element> in <Collection> | <predicate>}.<property>.<operation>` when the operation applies to an attribute of the collection. .<operation> may be repeated arbitrarily
+
+Sets are sometimes defined using this notation `{x : x ∈ N, 3 <= x <= 4} `
+* this is equivalent to `{x in N where x in [3..4]}` which is an infinite set if X is real or the set {3,4} if x is integer.
+* this is equivalent to `{x in N where x>=3, x<=4]}`
+* its also equivalent to `{x in {3,4}}` when x is integer
 
 Multiple collections can be joined and filtered. Note: In place of | you can also use "where" or "filter"
   
