@@ -14,7 +14,7 @@
 * Lists are collections of objects that have been arranged into a specific sequence 
 
 ## Operations on Collections
-* A collection can be sequenced on one or more attributes using ->sortedBy or ->sortedByDesc
+* A collection can be sequenced on one or more attributes using .sortedBy or .sortedByDesc
 * An operation can return any data type including a collection.
 
 General structure can be
