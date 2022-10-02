@@ -90,12 +90,12 @@ size, iterator(), add() or +=, remove() or -=, clear
 ## Sequenced Collection operators
   Collection must be sorted eg `sortedCollection=collection.sortedBy(age)`
   
-  Operation|Example
-  -|-
-->at(n)|`{p in Person where age>65}.sortedBy(age).at(1)` returns the youngest p over 65
-->first(n)|`{p in Person where age>65}.sortedBy(age).first` returns the youngest p over 65
-->last(n)|`{p in Person where age>65}.sortedBy(age).last(2)` returns the oldest 2 p over 65
-->subSequence(i,j)|`{p in Person}.sortedBy(age).subSequence(2,Person.size-1)` returns all but the youngest and oldest p
+  Operation|Example|Return
+  -|-|-
+->at(n)|`{p in Person where age>65}.sortedBy(age).at(1)`| returns the youngest p over 65
+->first(n)|`{p in Person where age>65}.sortedBy(age).first`| returns the youngest p over 65
+->last(n)|`{p in Person where age>65}.sortedBy(age).last(2)`| returns the oldest 2 p over 65
+->subSequence(i,j)|`{p in Person}.sortedBy(age).subSequence(2,Person.size-1)`| returns all but the youngest and oldest p
 
 ## Multiple Collection operators (Collections are of the same type)
   Assume A={red,green,blue} and B={red,yellow,blue,purple} where A and D are sets of instances of the same type
