@@ -92,10 +92,10 @@ size, iterator(), add() or +=, remove() or -=, clear
   
   Operation|Example|Return
   -|-|-
-->at(n)|`{p in Person where age>65}.sortedBy(age).at(1)`| returns the youngest p over 65
-->first(n)|`{p in Person where age>65}.sortedBy(age).first`| returns the youngest p over 65
-->last(n)|`{p in Person where age>65}.sortedBy(age).last(2)`| returns the oldest 2 p over 65
-->subSequence(i,j)|`{p in Person}.sortedBy(age).subSequence(2,Person.size-1)`| returns all but the youngest and oldest p
+.at(n)|`{p in Person where age>65}.sortedBy(age).at(1)`| returns the youngest p over 65
+.first(n)|`{p in Person where age>65}.sortedBy(age).first`| returns the youngest p over 65
+.last(n)|`{p in Person where age>65}.sortedBy(age).last(2)`| returns the oldest 2 p over 65
+.subSequence(i,j)|`{p in Person}.sortedBy(age).subSequence(2,Person.size-1)`| returns all but the youngest and oldest p
 
 ## Multiple Collection operators (Collections are of the same type)
   Assume A={red,green,blue} and B={red,yellow,blue,purple} where A and D are sets of instances of the same type
@@ -103,7 +103,7 @@ size, iterator(), add() or +=, remove() or -=, clear
   Operation|Example|Result|Explain
   -|-|-|-
 union              | `C=A+B`         |C={red,green,yellow,blue,purple} | what is in A and B combined. `A+B=B+A`
-intersection       | `C=A@B`         |C={red,blue}                     | what is common to both A and B. Note `A@B<>B@A`
+intersection       | `C=A@B`         |C={red,blue}                     | what is common to both A and B. Note `A@B=B@A`
 difference         | `C=A-B`         |C={green}                        | what is in A but not B. `A-B<>B-A`
 difference         | `C=B-A`         |C={yellow,purple}                | what is in B but not A.
 difference         | `C=(A+B)-(A@B)` |C={yellow,green,purple}          | what is not in both A and B. Also `C=(A-B)+(B-A)`
