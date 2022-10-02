@@ -27,7 +27,7 @@ Multiple collections can be joined and filtered. Note: In place of | you can als
   
 Example|Explanation
 -|-
-`{color in (red,green,blue},number in {1,2,3,)}`| would generate the cross product of 9 tuples of the form <color,number>
+`{color in (red,green,blue},number in {1,2,3,)}`| would generate the cross product of 9 tuples of the form <color,number>. i.e. (red,1), (red,2),(red,3),(green,1),(green,2),(green,3),(blue,1),{blue,2),(blue,3)
 `{p in Persons, c in Cars where p.colorPref=c.color }`| would produce a collection of tuples <p,c> where the car has a color the person prefers
 
 NOTE: As you go from left to right in the expression you are getting more and more specific
