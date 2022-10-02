@@ -2,18 +2,18 @@
 
 Function|Example
 -|-
-.addDays|`'2021/2/27'.addDays(4)` would return '2021/5/3'
-.addBusinessDays(country)|`'2022/7/1'addBusinessdays(2)` returns '2022/7/6
+.addDays|`date('2021/2/27').addDays(4)` would return date('2021/5/3')
+.addBusinessDays(country)|`date('2022/7/1').addBusinessdays(2)` returns '2022/7/6'
 .addMonths|
 .addYears|
 .day|
 .dayOfWeek|Sunday=1
 .dayOfYear|
-.daysBetween|'2022/1/1'.daysBetween('2022/2/1') returns 30
+.daysBetween|'date(2022/1/1').daysBetween(date('2022/2/1')) returns 30
 .in|
 .IsLeapYear|
-.isHoliday(country)|`'2021/11/4'.isHoliday('india')` would return true since is Diwali
-.holiday(country)|`'2021/11/4'.holiday('india')` would return 'Diwali'
+.isHoliday(country)|`date('2021/11/4').isHoliday('india')` would return true since is Diwali
+.holiday(country)|`date('2021/11/4').holiday('india')` would return 'Diwali'
 .isWeekend
 .milliseconds|
 .month|
