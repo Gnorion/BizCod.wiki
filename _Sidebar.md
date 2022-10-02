@@ -1,4 +1,4 @@
-* [BizDev Home](https://github.com/AionNext/BizDev)
+* [BizDev Home](https://github.com/AionNext/BizDev/wiki)
 * [BizCod Home](Home)
 * [BizVR Home](https://github.com/AionNext/BizVR/wiki)
 * [[Programming Guide]]
