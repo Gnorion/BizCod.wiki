@@ -24,31 +24,31 @@ Example|Explanation
 
 NOTE: As you go from left to right in the expression you are getting more and more specific
   
-Business Question                                                 | Possible Implementation
------------------------------------------------------------------ | ---------------------------------------------------------------------------------------
-Is there any person over 65?                                      | `{p in Person where age>65}.notEmpty`                   returns T or F
-Are there any persons between 13 and 19?                          | `{p in Person where age in [13..19]}.notEmpty`          returns T or F
-Are there more than 2 persons between 20 and 65?                  | `{p in Person where age in [20..65]}.size > 2`          returns T or F
-How many persons between 20 and 65?                               | `n={p in Person where age in [20..65]}->size`            sets the value of n
-Find males under 13                                               | `mu13={p in Person where age<13, gender='male'}`         creates a collection named mu13
-Are all the people over 65 male?                                  | `{p in Person where age>65}.gender.allContain('male')`  returns T or F
-Are there any males over 65 ?                                     | `{p in Person where age>65,gender='male'}.notEmpty`     returns T or F
-Are there any non-males over 65?                                  | `{p in Person where age>65,gender<>'male'}.notEmpty`
-What is the highest income for males over 65?                     | `highest={p in Person where age>65,gender='male'}.income.max`
-Is the youngest person over 65 a male?                            | `{p in Person where age>65}.sortedBy(age).first.gender = 'male'`returns T or F
-What is the sum of incomes for people over 65                     | `incomeSum={p in Person where age>65}.income.sum`        returns the sum of incomes
-Is the lowest income for over 65s greater than zero?              | `{p in Person where age>65}.income.min >0`               returns T or F
-What is the average age of the oldest 3 males between 21 and 45?  | `avgAge={p in Person where age in [20..65],gender='male'}.sortedBy(age).first(3).age.avg`
-Which are the oldest 3 males between 21 and 45?                   | `oldest={p in Person where age in [20..65],gender='male'}.sortedBy(age).first(3)` collection saved for later use
-What is the sum of the incomes for the oldest N males?            | `incomeSum={p in Person where gender='male'}.sortedByDesc(age).first(N).income.sum`
+Business Question                                                 | Possible Implementation| Return Value
+----------------------------------------------------------------- | ---------------------------------------------------------------------------------------|-
+Is there any person over 65?                                      | `{p in Person where age>65}.notEmpty`          |         returns T or F
+Are there any persons between 13 and 19?                          | `{p in Person where age in [13..19]}.notEmpty` |         returns T or F
+Are there more than 2 persons between 20 and 65?                  | `{p in Person where age in [20..65]}.size > 2` |         returns T or F
+How many persons between 20 and 65?                               | `n={p in Person where age in [20..65]}->size`   |         sets the value of n
+Find males under 13                                               | `mu13={p in Person where age<13, gender='male'}`|         creates a collection named mu13
+Are all the people over 65 male?                                  | `{p in Person where age>65}.gender.allContain('male')`|  returns T or F
+Are there any males over 65 ?                                     | `{p in Person where age>65,gender='male'}.notEmpty` |    returns T or F
+Are there any non-males over 65?                                  | `{p in Person where age>65,gender<>'male'}.notEmpty`|
+What is the highest income for males over 65?                     | `highest={p in Person where age>65,gender='male'}.income.max`|
+Is the youngest person over 65 a male?                            | `{p in Person where age>65}.sortedBy(age).first.gender = 'male'`|returns T or F
+What is the sum of incomes for people over 65                     | `incomeSum={p in Person where age>65}.income.sum`  |      returns the sum of incomes
+Is the lowest income for over 65s greater than zero?              | `{p in Person where age>65}.income.min >0`          |     returns T or F
+What is the average age of the oldest 3 males between 21 and 45?  | `avgAge={p in Person where age in [20..65],gender='male'}.sortedBy(age).first(3).age.avg`| returns a number
+Which are the oldest 3 males between 21 and 45?                   | `oldest={p in Person where age in [20..65],gender='male'}.sortedBy(age).first(3)`| collection saved for later use
+What is the sum of the incomes for the oldest N males?            | `incomeSum={p in Person where gender='male'}.sortedByDesc(age).first(N).income.sum`| returns a number
 What state does the youngest person over 65 live in?              | `state={p in Person where age>65}.state.sortedBy(age).first.state`
-Find all the males over 65.                                       | `seniorMales={p in Person where age>65,gender='male'}` collection saved for further use
-Then find their average income.                                   | `seniorMaleAvgIncome=seniorMales.income.avg`     result is a value
+Find all the males over 65.                                       | `seniorMales={p in Person where age>65,gender='male'}` |collection saved for further use
+Then find their average income.                                   | `seniorMaleAvgIncome=seniorMales.income.avg`  |   result is a value
 Is the highest income of the oldest 5 persons greater than 10000? | `{p in Person}.sortedBy(age).first(5).sortedByDesc(income).first.income>10000`
 Is person with the lowest income over parm.x a parm.gender        | `{p in Person where  income>parm.x}.sortedBy(income).first.gender=parm.gender`
-Is there a male over 65?                                          | `{p in Person where age>65}.exists(gender='male')` returns true or false
-or alternatively                                                  | `{p in Person}.exists(gender='male',age>65)` returns true or false
-or alternatively                                                  | `{p in Person where gender='male',age>65}.size>0` returns true or false
+Is there a male over 65?                                          | `{p in Person where age>65}.exists(gender='male')` |returns true or false
+or alternatively                                                  | `{p in Person}.exists(gender='male',age>65)`|returns true or false
+or alternatively                                                  | `{p in Person where gender='male',age>65}.size>0`| returns true or false
 .                                                                 |
 Find the sum of the two lowest book prices                        | `lowest_two=Books.sortedBy(price).at(1).price+Books.sortedBy(price).at(2).price` returns a number
 or                                                                | `lowest_two=Books.sortedBy(price).first(2).price.sum`
