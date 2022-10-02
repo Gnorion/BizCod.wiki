@@ -21,6 +21,8 @@ Example|Explanation
 -|-
 `{color in (red,green,blue},number in {1,2,3,)}`| would generate the cross product of 9 tuples of the form <color,number>
 `{p in Persons, c in Cars where p.colorPref=c.color }`| would produce a collection of tuples <p,c> where the car has a color the person prefers
+
+NOTE: As you go from left to right in the expression you are getting more and more specific
   
 Business Question                                                 | Possible Implementation
 ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------
@@ -43,32 +45,40 @@ What state does the youngest person over 65 live in?              | `state={p in
 Find all the males over 65.                                       | `seniorMales={p in Person where age>65,gender='male'}` collection saved for further use
 Then find their average income.                                   | `seniorMaleAvgIncome=seniorMales.income.avg`     result is a value
 Is the highest income of the oldest 5 persons greater than 10000? | `{p in Person}.sortedBy(age).first(5).sortedByDesc(income).first.income>10000`
-Is person with the lowest income over parm.x a parm.gender        | `{p in Person where  income > parm.x} .sortedBy(income).first.gender = parm.gender`
-Is there a male over 65?                                          | `{p in Person where age>65}.exists(gender='male')`
-or alternatively                                                  | `{p in Person}.exists(gender='male',age>65)`
-or alternatively                                                  | `{p in Person where gender='male',age>65}.size>0`
+Is person with the lowest income over parm.x a parm.gender        | `{p in Person where  income>parm.x}.sortedBy(income).first.gender=parm.gender`
+Is there a male over 65?                                          | `{p in Person where age>65}.exists(gender='male')` returns true or false
+or alternatively                                                  | `{p in Person}.exists(gender='male',age>65)` returns true or false
+or alternatively                                                  | `{p in Person where gender='male',age>65}.size>0` returns true or false
 .                                                                 |
-Find the sum of the two lowest book prices                        | `lowest_two=Books.sortedBy(price).at(1).price + Books.sortedBy(price).at(2).price`
+Find the sum of the two lowest book prices                        | `lowest_two=Books.sortedBy(price).at(1).price+Books.sortedBy(price).at(2).price` returns a number
 or                                                                | `lowest_two=Books.sortedBy(price).first(2).price.sum`
 or                                                                | `lowest_two=Books.sortedBy(price).subSequence(1,2).price.sum`
 
-Person->iterate(<any expression>)
-Eg {p in Person}->iterate(p.spendable=p.gross-p.taxes)
+
+NOTE  
+`avgAge={p in Person where age in [20..65],gender='male'}.sortedBy(age).first(3).age.avg` can be expressed as a series of statements:
+1. `adultMales={p in Person where age in [20..65],gender='male'}`
+1. `adultMalesAscendingAge=adultMales.sortedBy(age)`
+1. `youngestThreeAdultMales=adultMalesAscendingAge.first(3)`
+1. `avgAge=youngestThreeAdultMales.age.avg`
+
+Person.iterate(<any expression>)
+Eg {p in Person}.iterate(p.net=p.gross-p.taxes)  updates p.net for all persons
 
 
 ## Basic Collection Operators
 size, iterator(), add() or +=, remove() or -=, clear
 
 ## Single Collection operators
-  Operation|Example
-  -|-
-->exists|`{p in Person where age>65}.exists(gender='male')` true if **any** p over 65 is male
-->forall|`{p in Person where age>65}.forAll(gender='male')` true is **all** p over 65 are male
-->isEmpty|`{p in Person where age>65}.isEmpty` true if there are **no** p over 65
-->notEmpty|`{p in Person where age>65}.notEmpty` true if there is **at least one** p over 65
-->size|`{p in Person where age>65}.size` returns the number of  p over 65
-->sortedBy|`{p in Person where age>65}.sortedBy(age)` the set of p over 65 in ascending age
-->sortedByDesc|`{p in Person where age>65}.sortedByDec(age)` the set of p over 65 in descending age
+  Operation|Example|Result
+  -|-|-
+.exists|`{p in Person where age>65}.exists(gender='male')`| true if **any** p over 65 is male
+.forall|`{p in Person where age>65}.forAll(gender='male')`| true if **all** p over 65 are male
+.isEmpty|`{p in Person where age>65}.isEmpty`| true if there are **no** p over 65
+.notEmpty|`{p in Person where age>65}.notEmpty`| true if there is **at least one** p over 65
+.size|`{p in Person where age>65}.size`| returns the number of  p over 65
+.sortedBy|`{p in Person where age>65}.sortedBy(age)`| the set of p over 65 in ascending age
+.sortedByDesc|`{p in Person where age>65}.sortedByDec(age)`| the set of p over 65 in descending age
 ## Sequenced Collection operators
   Collection must be sorted eg `sortedCollection=collection.sortedBy(age)`
   
@@ -101,13 +111,13 @@ union        | `transportation=cars+boats+planes`|merges three sets of **differe
 union        | `transportation={c in Cars where seats>4,insured=True}+(b in boats where type='hovercraft',seaworthy=True})+{p in Planes where age<5}` | merges three sets with filters
   
 ## Attribute specific operators:
-   Operation|Example
-  -|-
-.max
-.min
-.avg
-.allContain(<string>)|`{p in Person where age>65}.gender.allContain('male')` equivalent to `Person->forAll(age>65,gender='male')`
-.uniqueCount(<string>)|`{p in Person where age in [18..65]}.gender.uniqueCount` Number of unique genders in persons 18..65
+   Operation|Example|Notes
+  -|-|-
+.max|`{p in Person where age>65}.income.max`|Largest income of people over 65
+.min|`{p in Person where age>65}.income.min`|Smallest income of people over 65
+.avg|`{p in Person where age>65}.income.avg`|Average income of people over 65
+.allContain(<string>)|`{p in Person where age>65}.gender.allContain('male')`| equivalent to `Person.forAll(age>65,gender='male')`
+.uniqueCount(<string>)|`{p in Person where age in [18..65]}.gender.uniqueCount`| Number of unique genders in persons 18..65
 
 ## Filters (produce subsets of a collection)
 [list of any valid expression involving attributes of the collection that evaluates to boolean]
