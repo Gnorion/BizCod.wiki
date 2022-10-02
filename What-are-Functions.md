@@ -12,8 +12,7 @@ Function has the following properties
 The following statement represents a formal function definition
 
 ```js
-define function <name>([<args>]) -> variable [Type] 
-
+define function <name>([<args>]) 
   [<body>]
 ```
 
@@ -28,7 +27,7 @@ When the body is not provided, the function is `abstract`. Similar to data model
 ```js
 
   define
-    function calcMortgageAmortizationSchedule(Mortgage,MortgageScheme) -> MortgageAmortizationSchedule
+    function calcMortgageAmortizationSchedule(Mortgage,MortgageScheme)
 ```
 
 This function does not define the body and, therefore, it is abstract. Abstract functions cannot be executed becuse they do not have the body of processing. What is the purpose of body-less functions?
