@@ -1,9 +1,17 @@
+
+![image](https://user-images.githubusercontent.com/75703354/193438374-3e4cd65d-4de0-4f3a-932e-6fdf83dbe13f.png)
+
+
 # Collections
 
-* Collections are lists of objects that can be named and referred to. 
+* Collections are a bunch of objects that can be named and referred to. 
 * Different types of object can be grouped into a single collection.
 * Objects in a collection can be basic data types, or structured data types or even collections.
 * Special operations are available for processing collections
+# Sets
+* Sets are collections of objects of the same type that contain no duplicates
+# Lists
+* Lists are collections of objects that have been arranged into a specific sequence 
 
 ## Operations on Collections
 * A collection can be sequenced on one or more attributes using ->sortedBy or ->sortedByDesc
