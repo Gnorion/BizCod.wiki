@@ -1,5 +1,15 @@
 
-![image](https://user-images.githubusercontent.com/75703354/193438374-3e4cd65d-4de0-4f3a-932e-6fdf83dbe13f.png)
+![image](https://user-images.githubusercontent.com/75703354/193442932-89a5fb40-fd19-4470-a3b6-6aed2ec8933c.png)
+
+#  Basic Collections
+There are three basic collections.
+1. The basic collection is often called a bag. It stores objects with no ordering of
+the objects and no restrictions on them.
+2. Another unstructured collection is a set where repeated objects are not permitted: it holds at most one copy of each item. A set is often from a predefined
+universe.
+3. A collection where there is an ordering is often called a list. Specific examples
+include an array, a vector and a sequence. These have the same idea, but
+vary as to the methods they provide and the efficiency of those methods.
 
 
 # Collections
