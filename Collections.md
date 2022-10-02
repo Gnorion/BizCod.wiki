@@ -19,7 +19,7 @@ Multiple collections can be joined and filtered.
   
 Example|Explanation
 --|--
-`[ <p, q> in <[red,green,blue],[1,2,3]>  ]` | would generate the cross produce of 9 tuples of the form <p,q>
+`[ <p, q> in <[red,green,blue],[1,2,3]>  ]` | would generate the cross product of 9 tuples of the form <p,q>
 `[ <p, c> in < Persons, Cars> :  p.colorPref=c.color ]` | would produce a collection of tuples <p,c> where the car has a color the person prefers
   
 Business Question                                                 | Possible Implementation
