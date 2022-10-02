@@ -13,6 +13,8 @@
 &#767;
 &#2400;
 
+&#124;
+
 General structure can be
 
 `[<element> in <Collection> &#124; <predicate>].<operation>`  when operation applies to the collection as a whole or
