@@ -1,6 +1,6 @@
 # Collections
 
-* Collections are listsof objects that can be named and referred to. 
+* Collections are lists of objects that can be named and referred to. 
 * Different types of object can be grouped into a single collection.
 * Objects in a collection can be basic data types, or structured data types or even collections.
 * Special operations are available for processing collections
