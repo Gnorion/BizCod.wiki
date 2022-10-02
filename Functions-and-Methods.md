@@ -25,7 +25,7 @@ Expression|Description
 * [[Logical Functions]]
 * [Collection or Set Functions](Collections)
 
-# Applying Functions
+# Applying Methods
 `toy=toy.price`
 `toy=toy.tax`
 `toy=toy.shipping`
@@ -33,13 +33,25 @@ Expression|Description
 
 ![image](https://user-images.githubusercontent.com/75703354/193471148-ae04fa35-3d27-4408-8c72-2abf12e3b06d.png)
 
-# Composing Functions
+# Composing Methods
 `toy=toy.price.tax.shipping.total`
 
 ![image](https://user-images.githubusercontent.com/75703354/193471218-d930d603-7051-4d17-9685-4004d1e67555.png)
 
-# Defining Composed Functions
-`define functional finalTotal = .price.tax.shipping.total`
+# Defining Composed Methods
+```js
+define 
+    model Toys
+         color, size, shape, weight number,price number, tax number, shipping number, total number
+    method:finalTotal
+       return price.tax.shipping.total
+    method:price
+         if color='red' then return 5
+         if size='small' and shape='square' then return 10
+         if shape ='round' then return 20
+    method:tax
+    method:shipping
+```
 .finalTotal may now be used in place of .price.tax.shipping.total
 
 ![image](https://user-images.githubusercontent.com/75703354/193471257-908e64b7-0650-4412-b490-5a620d4a8f2f.png)
