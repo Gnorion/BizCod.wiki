@@ -11,9 +11,9 @@
 
 General structure can be
 
-`{<alias> in <collection>,<filter expression>}-><operation>`  when operation applies to the collection as a whole or
+`[<alias> in <collection> , <filter expression>].<operation>`  when operation applies to the collection as a whole or
 
-`{<alias> in <collection>,<filter expression>}.<attribute>-><operation>` when the operation applies to an attribute of the collection
+`[<alias> in <collection> , <filter expression>].<attribute>.<operation>` when the operation applies to an attribute of the collection
 
 Multiple collections can be joined and filtered. 
   
