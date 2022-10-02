@@ -1,4 +1,8 @@
-# Functions
+# Morphisms
+A morphism maps from a set of inputs to a set of outputs
+
+![image](https://user-images.githubusercontent.com/75703354/193469570-a2f31ce3-7b24-426a-913b-507410ebdf63.png)
+
 Functions and Methods are the tools you use to define the logic that process the data model
 Methods are defined in a data model and are either class or instance methods
 Functions are similar to class methods but are defined in libraries.
@@ -20,3 +24,23 @@ Expression|Description
 * [[Date Functions]]
 * [[Logical Functions]]
 * [Collection or Set Functions](Collections)
+
+# Applying Functions
+`toy=toy.price`
+`toy=toy.tax`
+`toy=toy.shipping`
+`toy=toy.total`
+
+![image](https://user-images.githubusercontent.com/75703354/193471148-ae04fa35-3d27-4408-8c72-2abf12e3b06d.png)
+
+# Composing Functions
+`toy=toy.price.tax.shipping.total`
+
+![image](https://user-images.githubusercontent.com/75703354/193471218-d930d603-7051-4d17-9685-4004d1e67555.png)
+
+# Defining Composed Functions
+`define functional finalTotal = .price.tax.shipping.total`
+.finalTotal may now be used in place of .price.tax.shipping.total
+
+![image](https://user-images.githubusercontent.com/75703354/193471257-908e64b7-0650-4412-b490-5a620d4a8f2f.png)
+
