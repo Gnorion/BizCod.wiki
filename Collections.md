@@ -11,7 +11,7 @@
 
 General structure can be
 
-`[<element> in <Collection> : <predicate>].<operation>`  when operation applies to the collection as a whole or
+`[<element> in <Collection> (U+262E) <predicate>].<operation>`  when operation applies to the collection as a whole or
 
 `[<element> in <Collection> : <predicate>].<property>.<operation>` when the operation applies to an attribute of the collection
 
