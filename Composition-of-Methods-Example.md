@@ -15,10 +15,14 @@ N1=L2.weight.avg| sets N1 to the average weight of the 5 persons in L2
 ## Approach 2
 The same things can be done in a single expression by concatenating the methods and without the need for all the intermediate lists.
 
+While this results in a more concise expression it can be a bit harder to comprehend.
+
 `N1={p in Persons where age>21}.sortedBy(income}.first(5).weight.avg`
 
+Because we are not creating lots of intermediate variables (C1,L1,L2):
 * This has fewer side effects.
-* It also takes less memory
+* It also takes less memory, if the collection is large
+* It allows for more flexibility in the underlying implementation of the methods (instead of actually copying the data elements we could simply keep a reference to it. This is particularly useful if the data elements themselves might be large structures. This way we only ever need to keep a single copy of the original data)
 
 We can interpret the expression by reading from left to right:
 1.   First a collection of Persons over 21 is created.
@@ -27,7 +31,7 @@ We can interpret the expression by reading from left to right:
 1.   The the **weight** attribute of those five is processed by the **.avg** method to produce a single number as the result.
 
 ## Approach 3
-We can go one step further and define a composed method
+We can go one step further and define a composed method comprising a sequence or chain of methods, the output of one being the input to the next
 ```js
 define method Persons:avgWeightFivePoorest
        return {}.sortedBy(income).first(5).weight.avg
