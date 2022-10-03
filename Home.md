@@ -1,4 +1,7 @@
 # BizCod Programming Language
+
+![image](https://user-images.githubusercontent.com/75703354/193655270-c5066345-90b2-4105-aea1-ad2399faff38.png)
+
 * [BizVR Home](https://github.com/AionNext/BizVR/wiki)
 * [BizOnt Home](https://github.com/AionNext/BizOnt/wiki)
 
