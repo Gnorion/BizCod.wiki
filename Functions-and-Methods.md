@@ -25,5 +25,6 @@ Expression|Description
 * [[Logical Functions]]
 * [Collection or Set Functions](Collections)
 
-
+[[Composition of Methods Example]]
+[[Toy Example]]
 
