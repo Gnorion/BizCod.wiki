@@ -38,19 +38,29 @@ Expression|Description
 
 ![image](https://user-images.githubusercontent.com/75703354/193471218-d930d603-7051-4d17-9685-4004d1e67555.png)
 
-# Defining Composed Methods
+# Defining Composed Methods  (not sure this is the best example - mep)
 ```js
 define 
     model Toys
-         color, size, shape, weight number,price number, tax number, shipping number, total number
-    method:finalTotal
-       return price.tax.shipping.total
-    method:price
-         if color='red' then return 5
-         if size='small' and shape='square' then return 10
-         if shape ='round' then return 20
-    method:tax
-    method:shipping
+         color, size, shape, weight number,
+         price number, tax number, shipping number, total number
+    method : finalTotal
+       return applyPricingRules.applyTaxRules.applyShippingRules.ApplyTotalRules
+    DT : applyPricingRules
+         if color='red' then price = 5
+         if size='small' and shape='square' then price =10
+         if shape ='round' then price =20
+         return toy
+    DT : applyTaxRules
+         tax = price * 0.075
+         return toy
+    DT : applyShippingRules
+         if weight > 100 then shipping = 8
+         if weight <=100 then shipping = 5
+         return toy
+    DT : applyTotalRules
+         total = price + tax + shipping
+         return toy
 ```
 .finalTotal may now be used in place of .price.tax.shipping.total
 
