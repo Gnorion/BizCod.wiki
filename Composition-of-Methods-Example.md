@@ -49,4 +49,4 @@ We could also express it in two steps like this
 C1 ={p in Persons where age>21}
 N1=C1.avgWeightFivePoorest
 ```
-This would be appropriate  if the collection C1 ws going top be processed by other functions or methods
+This would be appropriate  if the collection C1 was going to be processed by other functions or methods
