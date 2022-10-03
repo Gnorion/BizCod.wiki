@@ -9,7 +9,7 @@ Expression|Description
 -|-
 C1 ={p in Persons where age>21}|  unordered collection (bag) of persons each of which has age > 21
 L1=C1.sortedBy(income)| creates a list sorted by age in ascending order
-L2=L1.first(5) |creates a list containng the first 5 persons in L1
+L2=L1.first(5) |creates a list containing the first 5 persons in L1
 N1=L2.weight.avg| sets N1 to the average weight of the 5 persons in L2
 
 ## Approach 2
