@@ -55,7 +55,7 @@ Now we can say
 ## Approach 4
 We could also express it in two steps like this
 ```js
-C1 ={p in Persons where age>21}
+C1 ={p in Persons where p.age>21}
 B1=C1.avgWeightFivePoorest>200
 ```
 This would be appropriate  if the collection C1 was going to be processed by other functions or methods
