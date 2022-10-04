@@ -4,7 +4,7 @@
 Is the average weight of the five lowest income people over age 21 greater than 200lbs?
 
 ## Approach 1 Applying Methods In Separate Steps
-Go step by step creating intermediate objects for each component of the problem
+Apply the methods in separate steps, creating intermediate objects for each component of the problem
 Expression|Description
 -|-
 C1 ={p in Persons where age>21}|  unordered collection (bag) of persons each of which has age > 21
@@ -58,4 +58,5 @@ We could also express it in two steps like this
 C1 ={p in Persons where p.age>21}
 B1=C1.avgWeightFivePoorest>200
 ```
-This would be appropriate  if the collection C1 was going to be processed by other functions or methods
+This would be appropriate  if the collection C1 was going to be processed by other functions or methods such as this
+![image](https://user-images.githubusercontent.com/75703354/193912942-07f3c3af-0261-4eaf-8d36-a1a2cc18f801.png)
