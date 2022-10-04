@@ -47,7 +47,7 @@ define method {Persons}:avgWeightFivePoorest = sortedBy(income).first(5).weight.
 
 Now we can say
 
-`B1={p in Persons where age>21}.avgWeightFivePoorest>200`
+`B1={p in Persons where p.age>21}.avgWeightFivePoorest>200`
 
 ![image](https://user-images.githubusercontent.com/75703354/193737543-59c7dee3-a1c0-4e69-b35f-a9b1fd34daf1.png)
 
