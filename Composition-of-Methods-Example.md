@@ -1,7 +1,7 @@
 # Composition of Methods Example
 
 ## Sample Business Problem
-What is the average weight of the five lowest income people over age 21?
+Is the average weight of the five lowest income people over age 21 greater than 200lbs?
 
 ## Approach 1 Applying Methods In Separate Steps
 Go step by step creating intermediate objects for each component of the problem
@@ -11,6 +11,9 @@ C1 ={p in Persons where age>21}|  unordered collection (bag) of persons each of 
 L1=C1.sortedBy(income)| creates a list sorted by age in ascending order
 L2=L1.first(5) |creates a list containing the first 5 persons in L1
 N1=L2.weight.avg| sets N1 to the average weight of the 5 persons in L2
+B1=N1>200|B1 is true if avg weight>200, otherwise its false
+
+![image](https://user-images.githubusercontent.com/75703354/193736807-9df7f2cf-238d-4e2c-9cdc-01867bd72204.png)
 
 DISCUSSION POINT: Is this a copy of the data elements, or a list of pointers to the originals?
 
@@ -19,7 +22,9 @@ The same things can be done in a single expression by concatenating the methods 
 
 While this results in a more concise expression it can be a bit harder to comprehend.
 
-`N1={p in Persons where age>21}.sortedBy(income}.first(5).weight.avg`
+`B1={p in Persons where age>21}.sortedBy(income}.first(5).weight.avg>200`
+![image](https://user-images.githubusercontent.com/75703354/193736679-3484d071-cc01-4376-bd6d-47cab516e316.png)
+
 
 Because we are not creating lots of intermediate variables (C1,L1,L2):
 * This has fewer side effects. No left over variables to cleanup.
@@ -31,6 +36,7 @@ We can interpret the expression by reading from left to right:
 1.   Then the **.sortedBy(income)** method is applied to that collection to produce an ordered list (sequence)
 1.   Then the **.first(5)** method is applied to that list to create a list of just five elements
 1.   The the **weight** attribute of those five is processed by the **.avg** method to produce a single number as the result.
+1.   This number is compared with 200 resulting in a boolean True or False
 
 ## Approach 3
 We can go one step further and define a composed method comprising a sequence or chain of methods, the output of one being the input to the next
@@ -41,12 +47,14 @@ define method Persons:avgWeightFivePoorest
 NOTE: Exact syntax is still under discussion
 
 Now we can say
-`N1={p in Persons where age>21}.avgWeightFivePoorest`
+`B1={p in Persons where age>21}.avgWeightFivePoorest>200`
+![image](https://user-images.githubusercontent.com/75703354/193737543-59c7dee3-a1c0-4e69-b35f-a9b1fd34daf1.png)
+
 
 ## Approach 4
 We could also express it in two steps like this
 ```js
 C1 ={p in Persons where age>21}
-N1=C1.avgWeightFivePoorest
+B1=C1.avgWeightFivePoorest>200
 ```
 This would be appropriate  if the collection C1 was going to be processed by other functions or methods
