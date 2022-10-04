@@ -43,7 +43,11 @@ We can go one step further and define a composed method comprising a sequence or
 ```js
 define method Persons:avgWeightFivePoorest = {}.sortedBy(income).first(5).weight.avg
 ```
-NOTE: Exact syntax is still under discussion
+or , alternatively (to denote methods that operate on the entire class )
+
+```js
+define method {Persons}:avgWeightFivePoorest = sortedBy(income).first(5).weight.avg
+```
 
 Now we can say
 `B1={p in Persons where age>21}.avgWeightFivePoorest>200`
