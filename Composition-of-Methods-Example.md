@@ -61,6 +61,6 @@ B1=C1.avgWeightFivePoorest>200
 This would be appropriate  if the collection C1 was going to be processed by other functions or methods such as this
 ![image](https://user-images.githubusercontent.com/75703354/193912942-07f3c3af-0261-4eaf-8d36-a1a2cc18f801.png)
 
-B2=C1.sortedBy(age).first(5).height.max>80	        Is the maximum height of the five youngest persons over 21 greater than 80?
-B3=C1.sortedBy(age).last(5).forAll(gender='male')	Are the oldest five persons over 21 all male?
-B4=C1.select(gender='male',state='CA').size>50	        Are there more than 50 male persons in CA over 21?
+* `B2=C1.sortedBy(age).first(5).height.max>80`          Is the maximum height of the five youngest persons over 21 greater than 80?
+* `B3=C1.sortedBy(age).last(5).forAll(gender='male')`	Are the oldest five persons over 21 all male?
+* `B4=C1.select(gender='male',state='CA').size>50`      Are there more than 50 male persons in CA over 21?
