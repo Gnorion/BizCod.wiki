@@ -41,8 +41,7 @@ We can interpret the expression by reading from left to right:
 ## Approach 3
 We can go one step further and define a composed method comprising a sequence or chain of methods, the output of one being the input to the next
 ```js
-define method Persons:avgWeightFivePoorest
-       return {}.sortedBy(income).first(5).weight.avg
+define method Persons:avgWeightFivePoorest = {}.sortedBy(income).first(5).weight.avg
 ```
 NOTE: Exact syntax is still under discussion
 
