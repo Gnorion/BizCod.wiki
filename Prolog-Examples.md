@@ -14,7 +14,7 @@ action:		RDF.new(p1.object,'sibling',p2.object)
 binding:	{p in RDF where predicate='father'}
 action:		RDF.new(p.subject,'parent',p.object)
 
-// PARENT: if p is the parent of b then p is also the parent of any brother of b
+// PARENT: if p is the father of b then p is also the parent of any brother of b
 binding:	{p, b in RDF where p.predicate='father', b.predicate='brother',p.object=b.subject}
 action:		RDF.new(p.subject,'parent',b.object)
 ```
