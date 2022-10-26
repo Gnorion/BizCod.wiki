@@ -1,3 +1,2 @@
 
-2022 AionNEXT Corporation<br>
-we build soft and you build app | <b>soft4app</b>
+Gnorion Corporation 2022 
