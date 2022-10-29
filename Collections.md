@@ -141,6 +141,11 @@ union        | `transportation={c in Cars where seats>4,insured=True}+(b in boat
 ## Attribute specific operators:
    Operation|Example|Notes
   -|-|-
+.sum|`{1..100}.sum`|Sum of the first 100 numbers
+.sum|`{1..N}.sum`|Sum of the first N evennumbers
+.sum|`{n in 1..N where n.mod(2)=0}.sum`|Sum of the even numbers <= N
+.sum|`{p in Person where age>65}.income.sum`|Sum of incomes of people over 65
+.product|`{1..100}.product`|Product of the first 100 numbers
 .max|`{p in Person where age>65}.income.max`|Largest income of people over 65
 .min|`{p in Person where age>65}.income.min`|Smallest income of people over 65
 .avg|`{p in Person where age>65}.income.avg`|Average income of people over 65
