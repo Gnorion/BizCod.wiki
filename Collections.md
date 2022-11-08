@@ -56,8 +56,8 @@ Business Question                                                 | Possible Imp
 ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------|-
 Is there any person over 65?                                      | `{p in Person where age>65}.notEmpty`          |         returns T or F
 Are there any persons between 13 and 19?                          | `{p in Person where age in [13..19]}.notEmpty` |         returns T or F
-Are there more than 2 persons between 20 and 65?                  | `{p in Person where age in [20..65]}.size > 2` |         returns T or F
-How many persons between 20 and 65?                               | `n={p in Person where age in [20..65]}.size`   |         sets the value of n
+Are there more than 2 persons between 20 and 65?                  | `{p in Person where age in [20..65]}.size() > 2` |         returns T or F
+How many persons between 20 and 65?                               | `n={p in Person where age in [20..65]}.size()`   |         sets the value of n
 Find males under 13                                               | `mu13={p in Person where age<13, gender='male'}`|         creates a collection named mu13
 Are all the people over 65 male?                                  | `{p in Person where age>65}.gender.allContain('male')`|  returns T or F
 Are there any males over 65 ?                                     | `{p in Person where age>65,gender='male'}.notEmpty` |    returns T or F
