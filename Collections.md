@@ -142,7 +142,7 @@ union        | `transportation={c in Cars where seats>4,insured=True}+(b in boat
    Operation|Example|Notes
   -|-|-
 .sum|`{1..100}.sum`|Sum of the first 100 numbers
-.sum|`{1..N}.sum`|Sum of the first N evennumbers
+.sum|`{1..N}.sum`|Sum of the first N numbers
 .sum|`{n in 1..N where n.mod(2)=0}.sum`|Sum of the even numbers <= N
 .sum|`{p in Person where age>65}.income.sum`|Sum of incomes of people over 65
 .product|`{1..100}.product`|Product of the first 100 numbers
