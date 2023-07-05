@@ -3,7 +3,7 @@
 Function|Example
 -|-
 +=|`'ABC'+='XYZ'`Produces 'ABCXYZ'
- +|`'THE' + ' '  + 'CAT'` returns  'THE CAT' concatenate two strings
+ +|`'THE' + ' '  + 'CAT'` returns  'THE CAT' concatenate three strings
  .|`'THE ' + $n  + ' CATS'` returns  'THE 2 CATS' if n is 2. Type conversion is automatic
  <|`'CAR' < 'CAT' ` returns true compare two strings
  <=|
