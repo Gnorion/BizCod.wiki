@@ -6,10 +6,10 @@ Function|Example
  +|`'THE' + ' '  + 'CAT'` returns  'THE CAT' concatenate three strings
  .|`'THE ' + $n  + ' CATS'` returns  'THE 2 CATS' if n is 2. Type conversion is automatic
  <|`'CAR' < 'CAT' ` returns true compare two strings
- <=|
- <>|
- '>'|
- '>='|
+ <=|`'CAT' <= 'CAT' ` returns true compare two strings
+ <>|`'DOG' <> 'CAT' ` returns true compare two strings
+ '>'|`'CAT' > 'CAR' ` returns true compare two strings
+ '>='|`'CAT' >= 'CAR' ` returns true compare two strings
  .alphabet|`'THE CAT SAT ON THE MAT'.alphabet` returns ' ACEHMNOST'
  .characterAt(i)|`'THE CAT SAT ON THE MAT'.characterAt(6)` returns A. Null if i not in 1..string length
  .charsIn(validset)|`'THE CAT SAT ON THE MAT'.charsIn(' ACEHMNOST')` returns true if every char in the string is in the validset
