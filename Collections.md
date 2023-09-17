@@ -1,1 +1,1 @@
-[now here] (https://github.com/Gnorion/BizVR/wiki/Collections)
+now here https://github.com/Gnorion/BizVR/wiki/Collections
