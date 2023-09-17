@@ -1,1 +1,0 @@
-now here https://github.com/Gnorion/BizVR/wiki/Functions-and-Methods
